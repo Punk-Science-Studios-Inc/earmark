@@ -14,7 +14,7 @@ private const val TAG = "ChannelRepository"
  * list of their own. Matches the Go clients' defaults so both ends agree.
  */
 private val DEFAULT_INBOX_RELAYS = listOf(
-    "wss://relay.towerofsong.ca",
+    "wss://nos.lol",
     "wss://relay.primal.net"
 )
 

@@ -20,7 +20,7 @@ import (
 // by non-members are silently absent — a relay that holds none of your events
 // is worse than no relay, because readers still wait on it.
 var defaultRelays = []string{
-	"wss://relay.towerofsong.ca",
+	"wss://nos.lol",
 	"wss://relay.primal.net",
 }
 
