@@ -68,7 +68,7 @@ Connect to one or more Nostr relays via WebSocket and send:
 
 **Default relays** (use any, or all in parallel):
 ```
-wss://relay.towerofsong.ca
+wss://nos.lol
 wss://relay.primal.net
 ```
 
@@ -637,7 +637,7 @@ Web of trust does **not** grant access and is not a discovery mechanism. Members
 | AES key size | 32 bytes (AES-256) |
 | AES-GCM nonce size | 12 bytes |
 | AES-GCM tag size | 16 bytes |
-| Default relays | relay.towerofsong.ca, relay.primal.net |
+| Default relays | nos.lol, relay.primal.net |
 | Default Blossom servers | blossom.towerofsong.ca |
 
 ---
